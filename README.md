@@ -9,6 +9,18 @@ I build mobile apps, web platforms and SaaS products end to end — from the Flu
   <a href="mailto:sachinvinodmall@gmail.com">Email</a>
 </p>
 
+### About me
+I'm a Software / Product Engineer based in Mumbai, India, currently at **Korslet**. I own products end to end — designing the UI in Flutter or React, writing the Node.js or FastAPI backend, modelling the MongoDB data, wiring up AI features with OpenAI and Gemini, and deploying to AWS, Google Cloud and Firebase. I use Claude, Claude Code and ChatGPT every day for AI-assisted development.
+
+I've shipped mobile apps to Google Play, web platforms, SaaS dashboards and desktop apps for macOS and Windows — across networking, wellbeing, fitness, venture capital, parenting, education, commerce and print workflows.
+
+### Experience
+| Role | Company | Period |
+|---|---|---|
+| Software / Product Engineer | **Korslet** · Thane (Hybrid) | Dec 2025 — Present |
+| Mobile / Product Engineer | **Bitroot** · Thane | Mar 2024 — Dec 2025 |
+| Flutter Developer | **ricoz** · Remote | Nov 2023 — Feb 2024 |
+
 ### What I do
 - **Mobile** — cross-platform apps with Flutter & Dart, shipped to Google Play and the App Store
 - **Frontend** — React.js, TypeScript, Flutter Web and responsive UI
@@ -35,17 +47,18 @@ I build mobile apps, web platforms and SaaS products end to end — from the Flu
 ![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### Selected products
-| Product | What it is | Stack | Link |
-|---|---|---|---|
-| **Scan2Card** | AI business-card scanning & event lead management (ML Kit OCR + GPT-4o / Gemini) | Flutter · Node.js · MongoDB · AWS · OpenAI · Gemini | [Google Play](https://play.google.com/store/apps/details?id=com.scan2card.quickleads) |
-| **HappyTring** | Pay-per-minute counselling platform + counsellor app | Flutter · FastAPI · MongoDB | [Google Play](https://play.google.com/store/apps/details?id=com.happytring.app) |
-| **Parenthing** | Parenting app with a companion web dashboard | Flutter · Flutter Web | [Website](https://www.parenthingapp.com/) |
-| **LiftLeague** | Fitness competition platform | Flutter | [liftleague.in](https://liftleague.in) |
-| **AlphaSeed VO** | Startup investment & venture platform website | React | [alphaseedvo.com](https://alphaseedvo.com/) |
-| **Navi Mumbai Startup House** | Startup ecosystem website | React · TypeScript | [Website](https://navimumbaistartuphouse.com/) |
-| **MyPrintBot** | Offline desktop app for print workflows | Flutter · macOS · Windows | — |
-| **Superclass** | Educational learning platform | Flutter | [Google Play](https://play.google.com/store/apps/details?id=com.superclass.superclassone) |
+### Selected products (newest first)
+| Product | What it is | Stack | When | Link |
+|---|---|---|---|---|
+| **Scan2Card** | AI business-card scanning & event lead management (ML Kit OCR + GPT-4o / Gemini) | Flutter · Node.js · MongoDB · AWS · OpenAI · Gemini | Nov 2025 — Present | [Google Play](https://play.google.com/store/apps/details?id=com.scan2card.quickleads) |
+| **AlphaSeed VO** | Startup investment & venture platform website + dashboard | React · Flutter Web | Mar — Nov 2026 | [alphaseedvo.com](https://alphaseedvo.com/) |
+| **Navi Mumbai Startup House** | Startup ecosystem website | React · TypeScript | Oct — Nov 2026 | [Website](https://navimumbaistartuphouse.com/) |
+| **HappyTring** | Pay-per-minute counselling platform + counsellor app | Flutter · FastAPI · MongoDB | Aug — Oct 2026 | [Google Play](https://play.google.com/store/apps/details?id=com.happytring.app) |
+| **Rapsap** | Customer app + packing & delivery operations app | Flutter | Aug 2025 — Oct 2026 | [Google Play](https://play.google.com/store/apps/details?id=com.rapsap.customerapp) |
+| **Superclass** | Educational learning platform | Flutter | Jan — Sep 2026 | [Google Play](https://play.google.com/store/apps/details?id=com.superclass.superclassone) |
+| **MyPrintBot** | Offline desktop app for print workflows | Flutter · macOS · Windows | Mar — Aug 2026 | — |
+| **LiftLeague** | Fitness competition platform | Flutter | Apr — Jul 2026 | [liftleague.in](https://liftleague.in) |
+| **Parenthing** | Parenting app with a companion web dashboard | Flutter · Flutter Web | Mar 2024 — Jul 2026 | [Website](https://www.parenthingapp.com/) |
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=SachinMall&show_icons=true&hide_border=true" />
